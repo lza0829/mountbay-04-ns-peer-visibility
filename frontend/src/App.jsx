@@ -6,6 +6,7 @@ import 挂载账 from "./pages/挂载账.jsx";
 import 传播台 from "./pages/传播台.jsx";
 import 忙点闸 from "./pages/忙点闸.jsx";
 import 载界验 from "./pages/载界验.jsx";
+import 跨名窥视 from "./pages/跨名窥视.jsx";
 
 const 链 = [
   ["/", "入口"],
@@ -13,6 +14,7 @@ const 链 = [
   ["/挂载账", "挂载账"],
   ["/传播台", "传播台"],
   ["/忙点闸", "忙点闸"],
+  ["/跨名窥视", "跨名窥视"],
   ["/载界验", "载界验"],
 ];
 
@@ -41,6 +43,7 @@ export default function App() {
           <Route path="/挂载账" element={<挂载账 />} />
           <Route path="/传播台" element={<传播台 />} />
           <Route path="/忙点闸" element={<忙点闸 />} />
+          <Route path="/跨名窥视" element={<跨名窥视 />} />
           <Route path="/载界验" element={<载界验 />} />
         </Routes>
       </main>
